@@ -4,7 +4,7 @@
 [![Email](https://img.shields.io/badge/Email-veritas%40vts--tech.org-red)](mailto:veritas@vts-tech.org)
 
 **Technical Consultant · Programmer · Console Modder · 3D Maker**  
-Canada · [Veritas Technical Solutions](https://www.vts-tech.org/about)
+Canada · [Veritas Technical Solutions](https://www.vts-tech.org/about.html)
 
 ---
 
