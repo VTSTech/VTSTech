@@ -32,7 +32,7 @@ security assessment and systems work; shipping code on GitHub since 2015.
 | **[D2VP-QoL](https://github.com/VTSTech/D2VP-QoL)** | Diablo II Vanilla+QoL — Glide3x Vulkan + libretro shaders for Diablo II 1.14d. |
 | **[D2R-Mods](https://github.com/VTSTech/D2R-Mods)** | Collection of Diablo II Resurrected Mods I've written for D2RLoader |
 | **[D2R-toml-editor](https://github.com/VTSTech/D2R-toml-editor)** | Standalone C app that sweeps a D2R d2rloader config folder, discovers every *.toml file under it, and presents them in a tabbed browser. |
-| **[chocolate-doom-vk](https://github.com/VTSTech/chocolate-doom-vk)** | Chocolate Doom fork that runs every frame through libretro slang shader presets via Vulkan. |
+| **[chocolate-doom-vk](https://github.com/VTSTech/chocolate-doom-vk)** | Chocolate Doom fork that runs every frame through libretro slang shader presets via Vulkan. Implements [libslang-vk](https://github.com/VTSTech/libslang-vk) |
 
 ## Stack
 
