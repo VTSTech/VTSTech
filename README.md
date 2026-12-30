@@ -29,8 +29,8 @@ security assessment and systems work; shipping code on GitHub since 2015.
 | **[AgentKthx](https://github.com/VTSTech/AgentKthx)** | Minimal, modular, Python-stdlib agentic framework for tool-calling AI agents. Runs locally with Ollama/BitNet/TurboQuant or in the cloud with OpenRouter, ZAI, HuggingFace, and Gemini. |
 | **[skills](https://github.com/VTSTech/skills)** | A collection of AgentSkills — reusable, modular instruction sets for AI coding agents. |
 | **[libslang-vk](https://github.com/VTSTech/libslang-vk)** | Parse, translate and compile libretro slang shader presets as an embeddable C++23 library with a Vulkan execution path. |
-| **[D2VP-QoL](https://github.com/VTSTech/D2VP-QoL)** | Diablo II Vanilla+QoL — Glide3x Vulkan + libretro shaders for Diablo II 1.14d. |
-| **[D2R-Mods](https://github.com/VTSTech/D2R-Mods)** | Collection of Diablo II Resurrected Mods I've written for D2RLoader |
+| **[D2VP-QoL](https://github.com/VTSTech/D2VP-QoL)** | Diablo II Vanilla+QoL — [Glide3x Vulkan](https://github.com/VTSTech/Glide3xVK) + libretro shaders for Diablo II 1.14d. |
+| **[D2R-Mods](https://github.com/VTSTech/D2R-Mods)** | Collection of Diablo II Resurrected Mods I've written for [D2RLoader](https://www.d2rloader.net) |
 | **[D2R-toml-editor](https://github.com/VTSTech/D2R-toml-editor)** | Standalone C app that sweeps a D2R d2rloader config folder, discovers every *.toml file under it, and presents them in a tabbed browser. |
 | **[chocolate-doom-vk](https://github.com/VTSTech/chocolate-doom-vk)** | Chocolate Doom fork that runs every frame through libretro slang shader presets via Vulkan. Implements [libslang-vk](https://github.com/VTSTech/libslang-vk) |
 
