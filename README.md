@@ -30,7 +30,7 @@ security assessment and systems work; shipping code on GitHub since 2015.
 | **[skills](https://github.com/VTSTech/skills)** | A collection of AgentSkills — reusable, modular instruction sets for AI coding agents. |
 | **[libslang-vk](https://github.com/VTSTech/libslang-vk)** | Parse, translate and compile libretro slang shader presets as an embeddable C++23 library with a Vulkan execution path. |
 | **[D2VP-QoL](https://github.com/VTSTech/D2VP-QoL)** | Diablo II Vanilla+QoL — Glide3x Vulkan + libretro shaders for Diablo II 1.14d. |
-| **[d2-opensource-server](https://github.com/VTSTech/d2-opensource-server)** | Open-source Diablo II closed realm: native Linux game server + realmd on Redis and PostgreSQL. |
+| **[D2R-Mods](https://github.com/VTSTech/D2R-Mods)** | Collection of Diablo II Resurrected Mods I've written for D2RLoader |
 | **[chocolate-doom-vk](https://github.com/VTSTech/chocolate-doom-vk)** | Chocolate Doom fork that runs every frame through libretro slang shader presets via Vulkan. |
 
 ## Stack
